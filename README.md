@@ -18,7 +18,7 @@ DataLens is a full-stack dataset profiling, visual analytics, and version-compar
 
 
 ### 1. Overview & Version Comparison
-![DataLens Overview and Version Comparison](docs/screenshots/overview-comparison.png)
+![DataLens Overview and Version Comparison]([docs/screenshots/overview-comparison.png](https://github.com/joshith018/DataLens/blob/main/docs/screenshots/chart%20analysis.png))
 
 ### 2. Interactive Chart Studio
 ![DataLens Charts and Analytics View](docs/screenshots/charts-analytics.png)
