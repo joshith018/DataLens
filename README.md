@@ -16,16 +16,16 @@ DataLens is a full-stack dataset profiling, visual analytics, and version-compar
 
 ## Working Screenshots
 
-
-### 1. Overview & Version Comparison
-![DataLens Overview and Version Comparison](docs/screenshots/chart analysis.png)
+### 1. Overview
+![DataLens Overview](docs/screenshots/overview.png)
 
 ### 2. Interactive Chart Studio
-![DataLens Charts and Analytics View](docs/screenshots/charts-analytics.png)
+![DataLens Chart Analysis](docs/screenshots/chart%20analysis.png)
 
-### 3. Column Health & Data Preview
-![DataLens Column Health and Data Preview](docs/screenshots/column-health-preview.png)
+### 3. Version Comparison
+![DataLens Version Comparison](docs/screenshots/version%20comparison.png)
 
+---
 
 ## Project Structure
 
@@ -39,5 +39,8 @@ DataLens/
 │       ├── index.css
 │       └── api.js
 ├── docs/
-│   └── screenshots/  
+│   └── screenshots/
+│       ├── overview.png
+│       ├── chart analysis.png
+│       └── version comparison.png
 └── README.md
